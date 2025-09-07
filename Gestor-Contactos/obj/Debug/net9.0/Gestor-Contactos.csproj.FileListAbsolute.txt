@@ -1,0 +1,14 @@
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\bin\Debug\net9.0\Gestor-Contactos.exe
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\bin\Debug\net9.0\Gestor-Contactos.deps.json
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\bin\Debug\net9.0\Gestor-Contactos.runtimeconfig.json
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\bin\Debug\net9.0\Gestor-Contactos.dll
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\bin\Debug\net9.0\Gestor-Contactos.pdb
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\obj\Debug\net9.0\Gestor-Contactos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\obj\Debug\net9.0\Gestor-Contactos.AssemblyInfoInputs.cache
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\obj\Debug\net9.0\Gestor-Contactos.AssemblyInfo.cs
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\obj\Debug\net9.0\Gestor-Contactos.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\obj\Debug\net9.0\Gestor-Contactos.dll
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\obj\Debug\net9.0\refint\Gestor-Contactos.dll
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\obj\Debug\net9.0\Gestor-Contactos.pdb
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\obj\Debug\net9.0\Gestor-Contactos.genruntimeconfig.cache
+C:\Users\user\OneDrive\Documents\PROGRAMACION\Gestor-Contactos\Gestor-Contactos\obj\Debug\net9.0\ref\Gestor-Contactos.dll
